@@ -1,7 +1,7 @@
 # Explanation
 
-## Define RGB LED Pins:
-* At lines 1-3, assign constants (r_pin, g_pin, and b_pin) to represent pin numbers for the RGB LED components. This improves code readability and 1. allows easy modification of pin assignments.
+* Define RGB LED Pins:
+> At lines 1-3, assign constants (r_pin, g_pin, and b_pin) to represent pin numbers for the RGB LED components. This improves code readability and 1. allows easy modification of pin assignments.
 
 * Declare Variables for RGB Values:
 > At lines 5-7, declare variables (r, g, and b) to store the randomly generated values for the RGB LED components.
