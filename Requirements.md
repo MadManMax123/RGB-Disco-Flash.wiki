@@ -33,7 +33,7 @@ The following are the pins on an original and legal Arduino UNO R3.
 > 3.3V pin for receiving 3.3v of voltage
 > 5V pin to receive 5v of voltage
 > RES pin to digitally restart the program execution from the beginning.
-> The ISCP connections in the Arduino are used for synchronisation in an I2C network between master and slave devices. They are used with SDA and SCL pins. They are:
+> The ISCP connections in the Arduino are used for synchronization in an I2C network between master and slave devices. They are used with SDA and SCL pins. They are:
 >> MISO (Master Inn Slave Out) 
 >> 5V (5V output)
 >> SCK (Clock from master to slave)
